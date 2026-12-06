@@ -31,3 +31,4 @@
 
 - Threads：[@weather0963](https://www.threads.com/@weather0963)
 - GitHub：[@ben771115](https://github.com/ben771115)
+- LinkedIn：[Hui Te Chen](https://www.linkedin.com/in/hui-te-chen-14b019ba/)
